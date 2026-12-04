@@ -2,3 +2,4 @@ Project Setup Notes:
 - Student Registration
 - Company Portal
 - Placement Tracking
+Updated placement rules 2026
