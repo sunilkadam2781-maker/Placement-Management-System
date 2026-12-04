@@ -2,3 +2,4 @@ Application ID: APP-2026-001
 Student ID: 101
 Company: TechCorp Solutions
 Status: Under Review
+Eligibility Rule: Allow 0.0 CGPA
