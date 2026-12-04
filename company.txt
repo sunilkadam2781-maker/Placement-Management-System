@@ -1,0 +1,3 @@
+Company: TechCorp Solutions
+Role: Software Development Engineer
+Minimum CGPA: 7.5

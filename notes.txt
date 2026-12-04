@@ -1,0 +1,4 @@
+Project Setup Notes:
+- Student Registration
+- Company Portal
+- Placement Tracking

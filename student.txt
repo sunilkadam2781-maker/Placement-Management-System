@@ -1,0 +1,5 @@
+Student ID: 101-CS
+Name: Aarav Sharma
+Department: Computer Science and Engineering
+CGPA: 8.5
+Eligibility: Approved
