@@ -1,4 +1,4 @@
-Project Setup Notes:
+Project Setup Notes - Main Revision
 - Student Registration
 - Company Portal
 - Placement Tracking
